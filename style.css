@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@500;600;700;800&display=swap');
+:root{--yellow:#ffd400;--black:#050505}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:#080808;color:#fff;font-family:Inter,Arial,sans-serif;padding:12px}
+.profile-shell{max-width:760px;margin:0 auto;border:2px solid var(--yellow);border-radius:25px;background:#000;min-height:calc(100vh - 24px);padding:30px 14px 18px;box-shadow:0 0 20px #ffd40012}
+.profile-header{text-align:center;padding:2px 8px 18px}
+.verified-title{font-family:Oswald, sans-serif;font-size:clamp(25px,5vw,36px);font-weight:700;letter-spacing:.2px;display:flex;justify-content:center;align-items:center;gap:7px}
+.crown{font-size:21px;color:#fff;transform:rotate(-15deg)}
+.verified{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#159be8;color:#fff;font:800 17px Inter;box-shadow:0 0 14px #159be877;margin-left:3px}
+.avatar{height:112px;width:112px;margin:22px auto 20px;border-radius:50%;border:3px solid var(--yellow);background:radial-gradient(circle at 50% 30%,#444 0 13%,#171717 14% 40%,#050505 70%);display:grid;place-items:center;box-shadow:0 0 19px #ffd40055;overflow:hidden}
+.avatar span{font:700 58px Oswald;color:var(--yellow);text-shadow:0 0 18px #ffd40088}
+.welcome{font:500 15px Oswald;color:#eee;margin:0 0 25px}
+h1{font:700 17px Oswald;color:var(--yellow);margin:0 0 18px;letter-spacing:.3px}
+.downloads{display:flex;flex-direction:column;gap:9px}
+.download-button{min-height:59px;border-radius:17px;background:var(--yellow);color:#080808;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:15px;padding:12px 14px;text-align:center;font:700 clamp(14px,3.1vw,19px) Oswald;letter-spacing:.35px;box-shadow:0 2px 0 #a88700;transition:transform .15s,filter .15s}
+.download-button:active{transform:scale(.985);filter:brightness(.92)}
+.download-icon{font:900 31px Inter;line-height:1}
+.community{text-align:center;border-top:1px solid #302900;margin-top:25px;padding:22px 8px 8px}
+.community p{font:600 13px Oswald;color:#aaa;letter-spacing:1px}
+.community a{display:inline-block;margin:5px 0 8px;background:#171717;border:1px solid var(--yellow);border-radius:10px;padding:13px 20px;color:var(--yellow);font:700 14px Oswald;text-decoration:none}
+.community small{display:block;color:#777;font-size:10px}
+footer{text-align:center;color:#666;font-size:9px;letter-spacing:1px;padding-top:20px}
+@media(min-width:600px){body{padding:22px}.profile-shell{padding:35px 24px 22px}.download-button{min-height:64px}.avatar{width:120px;height:120px}}
